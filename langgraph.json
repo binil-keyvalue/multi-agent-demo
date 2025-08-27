@@ -1,0 +1,14 @@
+{
+  "python_path": ".",
+  "dependencies": ["."],
+  "graphs": {
+    "explicit_control_flow": "./explicit_control_flow.py:create_explicit_workflow",
+    "dynamic_control_flow": "./dynamic_control_flow.py:create_dynamic_workflow",
+    "shared_full_history": "./shared_full_history.py:create_shared_history_workflow",
+    "shared_final_results": "./shared_final_results.py:create_final_results_workflow",
+    "agent_specific_histories": "./agent_specific_histories.py:create_agent_specific_workflow",
+    "different_state_schemas": "./different_state_schemas.py:create_different_schemas_workflow",
+    "handoff_representation": "./handoff_representation.py:create_handoff_workflow"
+  },
+  "env": ".env"
+}
